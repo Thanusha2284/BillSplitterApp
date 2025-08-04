@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>Bill Splitter</title></head>
+<body>
+  <h2>Split Your Bill</h2>
+  <form action="split" method="post">
+    Bill Amount: <input type="number" name="billAmount" step="0.01" required><br><br>
+    Number of People: <input type="number" name="numberOfPeople" required><br><br>
+    Tip (optional): <input type="number" name="tipAmount" step="0.01"><br><br>
+    <input type="submit" value="Generate QR Code">
+  </form>
+</body>
+</html>

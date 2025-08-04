@@ -1,0 +1,10 @@
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee" version="3.1">
+  <servlet>
+    <servlet-name>BillSplitterServlet</servlet-name>
+    <servlet-class>BillSplitterServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>BillSplitterServlet</servlet-name>
+    <url-pattern>/split</url-pattern>
+  </servlet-mapping>
+</web-app>
